@@ -1,5 +1,5 @@
 ## macOS
-**Recent version of this page https://xmrig.com/docs/miner/macos-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner/macos-build.**
 
 You need [Homebrew](https://brew.sh/) installed.
 ```
