@@ -1,4 +1,5 @@
 ## CentOS 7
+**:warning: Recent version of this page https://xmrig.com/docs/miner/centos7-build.**
 
 Thanks [Maxim-Mazurok](https://github.com/xmrig/xmrig/issues/326) for these instructions
 
