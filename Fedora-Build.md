@@ -1,4 +1,7 @@
 ## Fedora 25 or 26
+
+**:warning: Recent version of this page https://xmrig.com/docs/miner/fedora-build.**
+
 ```bash
 sudo dnf install -y git cmake gcc gcc-c++ libuv-static libstdc++-static libmicrohttpd-devel
 git clone https://github.com/xmrig/xmrig.git
