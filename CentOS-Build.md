@@ -1,5 +1,7 @@
-## CentOS 7
 **:warning: Recent version of this page https://xmrig.com/docs/miner/centos7-build.**
+
+<details>
+## CentOS 7
 
 Thanks [Maxim-Mazurok](https://github.com/xmrig/xmrig/issues/326) for these instructions
 
@@ -12,6 +14,4 @@ cmake .. -DUV_LIBRARY=/usr/lib64/libuv.a
 make
 ```
 
-## Additional CMake options
-
-* https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
+</details>
