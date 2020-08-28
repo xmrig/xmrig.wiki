@@ -1,4 +1,4 @@
-**:warning: Recent version of this page https://xmrig.com/docs/miner/ubuntu-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner/build/ubuntu.**
 
 <details>
 <summary>Old page</summary>
