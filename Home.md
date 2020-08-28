@@ -1,4 +1,4 @@
-**:warning: Recent version of this page https://xmrig.com/docs/miner/freebsd-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner.**
 
 <details>
 <summary>Old page</summary>
