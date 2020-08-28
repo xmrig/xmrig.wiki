@@ -1,4 +1,4 @@
-**:warning: Recent version of this page https://xmrig.com/docs/miner/centos7-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner/build/centos7.**
 
 <details>
 <summary>Old page</summary>
