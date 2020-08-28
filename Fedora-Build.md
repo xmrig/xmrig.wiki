@@ -1,6 +1,7 @@
-## Fedora 25 or 26
-
 **:warning: Recent version of this page https://xmrig.com/docs/miner/fedora-build.**
+
+<details>
+## Fedora 25 or 26
 
 ```bash
 sudo dnf install -y git cmake gcc gcc-c++ libuv-static libstdc++-static libmicrohttpd-devel
@@ -15,3 +16,4 @@ make
 ## Additional CMake options
 
 * https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
+</details>
