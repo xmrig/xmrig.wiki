@@ -1,4 +1,4 @@
-**:warning: Recent version of this page https://xmrig.com/docs/miner/fedora-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner/build/fedora.**
 
 <details>
 <summary>Old page</summary>
