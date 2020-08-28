@@ -1,4 +1,4 @@
-**:warning: Recent version of this page https://xmrig.com/docs/miner/macos-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner/build/macos.**
 
 <details>
 <summary>Old page</summary>
