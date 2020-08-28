@@ -1,6 +1,7 @@
 **:warning: Recent version of this page https://xmrig.com/docs/miner/freebsd-build.**
 
 <details>
+<summary>Old page</summary>
 ## FreeBSD 11
 There are 2 different ways of installing XMRig on FreeBSD 11.
 
