@@ -1,3 +1,8 @@
+**:warning: Recent version of this page https://xmrig.com/docs/miner/freebsd-build.**
+
+<details>
+<summary>Old page</summary>
+
 * [API](https://github.com/xmrig/xmrig/wiki/API)
 * [Threads configuration](https://github.com/xmrig/xmrig/wiki/Threads)
 * [Build instructions](https://github.com/xmrig/xmrig/wiki/Build)
@@ -7,3 +12,5 @@
   * [Windows](https://github.com/xmrig/xmrig/wiki/Windows-Build)
   * [macOS](https://github.com/xmrig/xmrig/wiki/macOS-Build)
   * [FreeBSD](https://github.com/xmrig/xmrig/wiki/FreeBSD-Build)
+
+</details>
