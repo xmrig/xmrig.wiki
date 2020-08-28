@@ -1,5 +1,6 @@
 **:warning: Recent version of this page https://xmrig.com/docs/miner/freebsd-build.**
 
+<details>
 ## FreeBSD 11
 There are 2 different ways of installing XMRig on FreeBSD 11.
 
@@ -45,3 +46,4 @@ make
 * `-DUV_LIBRARY=/usr/local/lib/libuv.a` Use static libuv version.
 * `-DMHD_LIBRARY=/usr/local/lib/libmicrohttpd.a` Use static libmicrohttpd version.
 * https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
+</details>
