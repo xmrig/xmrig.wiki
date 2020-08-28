@@ -1,4 +1,4 @@
-**:warning: Recent version of this page https://xmrig.com/docs/miner/windows-build.**
+**:warning: Recent version of this page https://xmrig.com/docs/miner/build/windows.**
 
 <details>
 <summary>Old page</summary>
